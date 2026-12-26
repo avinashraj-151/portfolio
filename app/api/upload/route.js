@@ -30,7 +30,7 @@ async function saveLocally(buffer, fileName) {
 export async function POST(request) {
   try {
     const session = await auth()
-    if (!session?.user?.email) {
+    if (session?.user?.role !== "admin" || !session.user.email) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
     }
 
@@ -154,7 +154,7 @@ export async function POST(request) {
 export async function DELETE(request) {
   try {
     const session = await auth()
-    if (!session?.user?.email) {
+    if (session?.user?.role !== "admin" || !session.user.email) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
     }
 

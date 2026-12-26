@@ -1,16 +1,11 @@
 @import "tailwindcss";
 
+/* The page scrolls as a whole. Only the story editor and the SnapFold page scroll inside a frame. */
+
 @theme {
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
-}
-
-html,
-body {
-  overscroll-behavior: none;
-  height: 100%;
-  overflow: hidden;
 }
 
 .site-main {

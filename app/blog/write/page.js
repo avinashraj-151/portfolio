@@ -13,7 +13,7 @@ export default async function WriteBlogPage({ searchParams }) {
 
   // Guard: Admin only
   if (!session?.user || session.user.role !== "admin") {
-    redirect("/blog")
+    redirect("/blog/stories")
   }
 
   const sParams = await searchParams

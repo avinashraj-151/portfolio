@@ -13,7 +13,7 @@ export default async function PublishPage({ params }) {
 
   // Guard: Admin only
   if (!session?.user || session.user.role !== "admin") {
-    redirect("/blog")
+    redirect("/blog/stories")
   }
 
   const { id } = await params

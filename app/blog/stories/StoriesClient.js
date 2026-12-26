@@ -7,8 +7,6 @@ import {
   SquarePen,
   Trash2,
   ExternalLink,
-  Heart,
-  MessageSquare,
   FileText,
   Clock,
   Sparkles,
@@ -82,7 +80,7 @@ export default function StoriesClient({ initialDrafts = [], initialPosts = [], u
   }
 
   return (
-    <div className="w-full min-h-screen bg-transparent text-neutral-900 font-sans pb-24">
+    <div className="story w-full min-h-screen bg-transparent text-neutral-900 font-sans pb-24">
       {/* ── Header Container ── */}
       <div className="mx-auto max-w-4xl px-4 sm:px-6 pt-10 sm:pt-14">
         {/* Breadcrumb Navigation */}
@@ -193,7 +191,7 @@ export default function StoriesClient({ initialDrafts = [], initialPosts = [], u
                   <p className="mt-1 text-xs text-neutral-500 max-w-sm">
                     {searchQuery
                       ? "Try searching for a different keyword or topic."
-                      : "When you publish drafts, they will appear here with live readers, comments, and like metrics."}
+                      : "When you publish drafts, they will appear here."}
                   </p>
                   {!searchQuery && (
                     <Link
@@ -246,16 +244,6 @@ export default function StoriesClient({ initialDrafts = [], initialPosts = [], u
                           {/* Metadata row */}
                           <div className="mt-2.5 flex items-center gap-3 text-xs text-neutral-400 flex-wrap">
                             <span>Published on {post.date}</span>
-                            <span>•</span>
-                            <span className="flex items-center gap-1 text-neutral-500">
-                              <Heart className="h-3.5 w-3.5 text-rose-500 fill-rose-500" />
-                              <span className="font-semibold text-neutral-700">{post.likes}</span>
-                            </span>
-                            <span>•</span>
-                            <span className="flex items-center gap-1 text-neutral-500">
-                              <MessageSquare className="h-3.5 w-3.5 text-neutral-400" />
-                              <span className="font-semibold text-neutral-700">{post.comments}</span>
-                            </span>
 
                             {post.tags.length > 0 && (
                               <>
@@ -439,7 +427,7 @@ export default function StoriesClient({ initialDrafts = [], initialPosts = [], u
               </strong>
               ?
               {deleteTarget.type === "post" &&
-                " This will permanently remove the article, comments, and likes from your portfolio."}
+                " This will permanently remove the article from your portfolio."}
             </p>
 
             <div className="mt-6 flex items-center justify-end gap-3">

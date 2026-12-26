@@ -10,8 +10,11 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     }),
   ],
   callbacks: {
+    /* Only the owner signs in, to write posts. Readers never need an account. */
     async signIn({ user, account, profile }) {
-      if (!user?.email) return true
+      if (!user?.email) return false
+      const known = await getUserByEmail(user.email)
+      if (known?.role !== "admin") return false
 
       try {
         const userId = account?.providerAccountId || profile?.sub || user.id

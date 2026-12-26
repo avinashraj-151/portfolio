@@ -178,7 +178,7 @@ export default function PublishClient({ draft, user }) {
 
       // Redirect after showing celebration
       setTimeout(() => {
-        router.push("/blog")
+        window.location.assign("/blog") // a full load, so the new post is there
       }, 1600)
     } catch (err) {
       console.error("Publish error:", err)

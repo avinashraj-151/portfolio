@@ -1,0 +1,32 @@
+# Avinash Raj
+
+> Personal site of Avinash Raj, a full-stack developer in Bihar, India, who builds web apps, Android apps and AI tools. Available for projects: avinashrajraj628@gmail.com
+
+## Products
+
+- [GateExam](https://www.avinashraj.in/work/gateexam): Preparation platform for GATE Computer Science, with a syllabus roadmap, previous-year questions, timed mocks and an AI tutor. https://gateexam.org
+- [RealCalculators](https://www.avinashraj.in/work/realcalculators): 166 free calculators for money, health, maths and everyday sums. https://www.realcalculators.com/
+- [SnapFold: Image to PDF Scanner](https://www.avinashraj.in/snapfold): Free, offline Android app that turns photos into PDFs. Scan documents with the camera or convert gallery images (JPG, PNG) to PDF, with 4-corner crop, rotate, filters, drag-to-reorder pages, and best/medium/low quality options. No account, no uploads, no tracking. Google Play: https://play.google.com/store/apps/details?id=com.snapfold.app
+- [CricDeck](https://www.avinashraj.in/cricdeck): Cricket trump card game for Android, getting ready to launch in India. The page has the full rules and a playable Super Over.
+- [Crew](https://www.avinashraj.in/crew): Mac app that runs several AI coding agents (Claude Code, Codex, Gemini, Cursor, Antigravity, OpenCode) on one project, each in its own Git worktree. You approve the plan and the merge. Its voice assistant is called Buddy. In development, macOS 14 or later.
+
+## Earlier work
+
+- [NextMatch](https://www.avinashraj.in/work/nextmatch): Dating app with a short daily list of matches and photos that start blurred.
+- [TestSeries](https://www.avinashraj.in/work/testseries): 48 mock tests for GATE Computer Science.
+- [GitHub Finder](https://www.avinashraj.in/work/github-finder): Search and browse GitHub profiles.
+
+## Pages
+
+- [About](https://www.avinashraj.in/about): Work, study, tools and coding profiles.
+- [Services](https://www.avinashraj.in/services): What he builds, how a project runs, and how to start one.
+- [Blog](https://www.avinashraj.in/blog)
+
+## Privacy policies
+
+- [SnapFold](https://www.avinashraj.in/snapfold/privacy)
+- [CricDeck](https://www.avinashraj.in/cricdeck/privacy)
+
+## Optional
+
+- [Everything in one file](https://www.avinashraj.in/llms-full.txt): Every question and answer on this site, as plain text.

@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache"
 import { NextResponse } from "next/server"
 import { auth } from "@/auth"
 import { upsertDraft, getLatestDraft, listDrafts, publishDraft, deleteDraft } from "@/lib/supabase"
@@ -8,7 +9,7 @@ import { upsertDraft, getLatestDraft, listDrafts, publishDraft, deleteDraft } fr
 export async function GET(request) {
   try {
     const session = await auth()
-    if (!session?.user?.email) {
+    if (session?.user?.role !== "admin" || !session.user.email) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
     }
 
@@ -36,7 +37,7 @@ export async function GET(request) {
 export async function POST(request) {
   try {
     const session = await auth()
-    if (!session?.user?.email) {
+    if (session?.user?.role !== "admin" || !session.user.email) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
     }
 
@@ -52,6 +53,7 @@ export async function POST(request) {
       if (!post) {
         return NextResponse.json({ error: "Failed to publish" }, { status: 500 })
       }
+      revalidatePath("/", "layout")
       return NextResponse.json({ post, published: true })
     }
 
@@ -83,7 +85,7 @@ export async function POST(request) {
 export async function DELETE(request) {
   try {
     const session = await auth()
-    if (!session?.user?.email) {
+    if (session?.user?.role !== "admin" || !session.user.email) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
     }
 
