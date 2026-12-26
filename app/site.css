@@ -88,7 +88,7 @@ header nav a.mail{background:var(--neel);color:#fff;padding-inline:20px;margin-l
 
 /* hero river */
 .hero{position:relative;background:var(--haldi);min-height:min(calc(100svh - 108px),940px);overflow:hidden;overflow:clip}
-.hero canvas,.end canvas,.pool canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero canvas,.pool canvas{position:absolute;inset:0;width:100%;height:100%}
 .hero .wrap{position:relative;pointer-events:none}
 .hero .wrap a{pointer-events:auto}
 .hero [data-shore]{padding-top:clamp(72px,14.5svh,122px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px 40px;align-items:end}
@@ -362,15 +362,14 @@ section:has(.match){overflow-x:clip}
 
 /* contact */
 .end{position:relative;background:var(--haldi);overflow:hidden;overflow:clip}
-/* the house stands on the bank; the water and its fish begin under the line */
-.end{padding-bottom:clamp(230px,24vw,400px)}.end>.bank{position:relative;border-bottom:3px solid;pointer-events:none}
-.end>.bank>.wrap{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:clamp(20px,4vw,72px);align-items:end;padding-top:clamp(44px,5vw,80px)}.end>.bank>.wrap>div{padding-bottom:clamp(36px,4vw,60px);pointer-events:auto}
-.end>.bank img{width:112%;max-width:none;margin:0 0 -5.4% -4%}
+/* the house stands on the footer */
+.end>.wrap{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:clamp(20px,4vw,72px);align-items:end;padding-top:clamp(44px,5vw,80px)}.end>.wrap>div{padding-bottom:clamp(44px,5vw,80px)}
+.end img{width:112%;max-width:none;margin:0 0 -5.4% -4%}
 .brief{margin-top:clamp(18px,2vw,30px)}.brief-line{font-size:clamp(1.55rem,2.75vw,2.6rem);font-weight:600;line-height:1.62;letter-spacing:-.012em;max-width:22em}
 .brief-part:last-child{display:block}.brief-pick{position:relative;display:inline-grid;align-items:center;white-space:nowrap;line-height:1.1;padding:.17em 1.5em .05em .5em;margin:0 .06em;border-radius:.36em;background:#fff;border:3px solid;font-weight:750;transition:background .15s}.brief-pick:hover{background:var(--lotus)}.brief-pick::after{content:"";position:absolute;right:.55em;top:50%;width:.36em;height:.36em;border:solid;border-width:0 3px 3px 0;transform:translateY(-68%) rotate(45deg);pointer-events:none}
 .brief-pick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:1rem;cursor:pointer}.brief-pick:has(:focus-visible){outline:3px solid var(--neel);outline-offset:3px}
 .brief .acts{margin-top:clamp(18px,2vw,28px)}.brief-or{margin-top:16px;overflow-wrap:anywhere}.brief-or a{font-weight:650}
-@media (max-width:900px){.end>.bank>.wrap{grid-template-columns:minmax(0,1fr);gap:0}.end>.bank>.wrap>div{padding-bottom:26px}.end>.bank img{width:min(88%,400px);margin:0 -10px -19px auto}}
+@media (max-width:900px){.end>.wrap{grid-template-columns:minmax(0,1fr);gap:0}.end>.wrap>div{padding-bottom:26px}.end img{width:min(88%,400px);margin:0 -10px -19px auto}}
 footer{background:var(--neel);color:#fff}
 .ends{display:grid;grid-template-columns:minmax(0,5fr) repeat(3,minmax(0,2fr));gap:30px clamp(20px,3vw,56px);padding-block:clamp(40px,4.4vw,68px) clamp(36px,4vw,56px)}
 .ends-me>a{font-size:clamp(2.1rem,3.7vw,3.5rem);font-weight:800;line-height:1;text-decoration:none;letter-spacing:-.02em}.ends-me p{margin-top:14px;max-width:24em}.ends h2{font-size:1.125rem;font-weight:700;line-height:1.2;letter-spacing:0;color:var(--haldi)}
@@ -378,7 +377,7 @@ footer{background:var(--neel);color:#fff}
 @media (max-width:860px){.ends{grid-template-columns:repeat(2,minmax(0,1fr))}.ends-me{grid-column:1/-1}}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media print{.hero canvas,.end canvas,.pool,.edge,.demo,header nav{display:none}}
+@media print{.hero canvas,.pool,.edge,.demo,header nav{display:none}}
 }
 
 /* A single blog post and the stories list keep their own markup. This recolours it to match. */

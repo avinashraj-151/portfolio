@@ -2,25 +2,22 @@ import Link from "next/link"
 import { lead, project } from "@/app/data/work"
 import { links } from "@/lib/site"
 import Brief from "./Brief"
-import River from "./River"
 
-/** The end of every page: a house by the river, a sentence to finish, and the way to everything else. */
-export default function Footer({ fish = lead }) {
+/** The end of every page: a house, a sentence to finish, and the way to everything else. */
+export default function Footer() {
   return (
     <>
       <div className="edge trio" aria-hidden="true" />
-      <River as="section" className="end" id="contact" fish={fish} pond="water">
-        <div className="bank" data-shore>
-          <div className="wrap">
-            <div>
-              <h2>Tell me what you want built.</h2>
-              <Brief />
-            </div>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/art/house.svg" alt="" width={560} height={360} loading="lazy" />
+      <section className="end" id="contact">
+        <div className="wrap">
+          <div>
+            <h2>Tell me what you want built.</h2>
+            <Brief />
           </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/art/house.svg" alt="" width={560} height={360} loading="lazy" />
         </div>
-      </River>
+      </section>
       <footer>
         <div className="wrap ends">
           <div className="ends-me">
