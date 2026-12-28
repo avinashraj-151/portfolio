@@ -10,8 +10,8 @@ export default function SiteShell({ children }) {
   const pathname = usePathname()
   const isWritePage = pathname?.startsWith("/blog/write")
 
-  /* SnapFold, CricDeck and Crew have sites of their own here, with their own header, footer and look. */
-  if (/^\/(snapfold|cricdeck|crew)(\/|$)/.test(pathname || "")) return <><TopProgressBar /><main>{children}</main></>
+  /* SnapFold, CricDeck, Crew and ClearFocus have sites of their own here, with their own header, footer and look. */
+  if (/^\/(snapfold|cricdeck|crew|clearfocus)(\/|$)/.test(pathname || "")) return <><TopProgressBar /><main>{children}</main></>
 
   /* The editor brings its own header and scrolls inside a full-height frame. */
   if (isWritePage) {

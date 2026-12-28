@@ -1,3 +1,4 @@
+import { clears, faqs as clearfocus, steps as install } from "../clearfocus/facts"
 import { faqs as cricdeck, formats, steps } from "../cricdeck/facts"
 import { abilities, faqs as crew } from "../crew/facts"
 import { questions } from "../data/questions"
@@ -9,11 +10,12 @@ import { siteUrl, updated } from "@/lib/site"
 export const dynamic = "force-static"
 
 const more = {
+  clearfocus: [...clears.map(([n, t]) => `- ${n}: ${t}`), "", "How to install:", ...install.map(([n, t], i) => `${i + 1}. ${n}: ${t}`)],
   cricdeck: ["How to play:", ...steps.en.map(([n, t], i) => `${i + 1}. ${n}: ${t}`), "", "Formats:", ...formats.map((f) => `- ${f.name}: ${f.cards}. ${f.win}`)],
   snapfold: features.map(([n, t]) => `- ${n}: ${t}`),
   crew: abilities.map(([n, t]) => `- ${n}: ${t}`),
 }
-const asked = { ...questions, cricdeck, snapfold, crew }
+const asked = { ...questions, clearfocus, cricdeck, snapfold, crew }
 const qa = (list = []) => list.flatMap(([q, a]) => [`### ${q}`, "", a, ""])
 
 /** The whole site as plain text, for AI assistants. It is made from the same facts as the pages. */

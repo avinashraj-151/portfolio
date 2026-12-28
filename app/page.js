@@ -52,7 +52,7 @@ async function LatestPost() {
 export default function Home() {
   return (
     <div className="mx">
-      <JsonLd data={pageGraph({ ...page, about: true, extra: [{ "@type": "ItemList", name: "Projects by Avinash Raj", itemListElement: [...lead, ...earlier].map((id, i) => ({ "@type": "ListItem", position: i + 1, name: project(id).name, url: `${siteUrl}${project(id).href}` })) }] })} />
+      <JsonLd data={pageGraph({ ...page, about: true, extra: [{ "@type": "ItemList", name: "Projects by Avinash Raj", itemListElement: [...lead, "clearfocus", ...earlier].map((id, i) => ({ "@type": "ListItem", position: i + 1, name: project(id).name, url: `${siteUrl}${project(id).href}` })) }] })} />
 
       <River as="section" className="hero" fish={lead} pond="full">
         <div className="wrap" data-shore>
@@ -75,6 +75,7 @@ export default function Home() {
         <Band id="snapfold">Scan notes, receipts and forms, or pick photos you already have. Nothing is uploaded and there is no account.</Band>
         <Band id="cricdeck" flip>Call one number on your card, and the higher number wins the round. It is getting ready to launch, starting in India.</Band>
         <Band id="crew">Each agent has a role, and Buddy, its voice assistant, lets you talk to it while you work. I use it on my own projects.</Band>
+        <Band id="clearfocus" flip>Move across the page to see it with and without ClearFocus. Everything it does stays on your computer, with no account and no tracking.</Band>
       </div>
 
       <section className="band white">

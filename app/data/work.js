@@ -163,6 +163,18 @@ export const work = [
     demo: "crop"
   },
   {
+    id: "clearfocus",
+    name: "ClearFocus",
+    color: "white",
+    href: "/clearfocus",
+    line: "A free ad blocker for Chrome that clears ads, trackers and pop-ups off the page.",
+    title: "ClearFocus: free ad blocker for Chrome",
+    desc: "ClearFocus is a free, open-source ad blocker for Chrome by Avinash Raj that blocks ads, trackers, pop-ups and sponsored clutter.",
+    category: "BrowserApplication",
+    os: "Chrome",
+    demo: "clear"
+  },
+  {
     id: "nextmatch",
     plate: ["pair", "pinkish"],
     name: "NextMatch",

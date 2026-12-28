@@ -24,7 +24,7 @@ export default function Footer() {
             <Link href="/">Avinash Raj</Link>
             <p>Full-stack developer in Bihar, India. I design, build and release apps, games and AI tools.</p>
           </div>
-          <nav aria-label="Projects"><h2>Projects</h2><ul>{lead.map((id) => <li key={id}><Link href={project(id).href}>{project(id).name}</Link></li>)}</ul></nav>
+          <nav aria-label="Projects"><h2>Projects</h2><ul>{lead.map((id) => <li key={id}><Link href={project(id).href}>{project(id).name}</Link></li>)}<li><Link href="/clearfocus">ClearFocus</Link></li></ul></nav>
           <nav aria-label="Pages"><h2>Pages</h2><ul><li><Link href="/services">Services</Link></li><li><Link href="/about">About</Link></li><li><Link href="/blog">Blog</Link></li></ul></nav>
           <nav aria-label="Elsewhere"><h2>Find me on</h2><ul>{Object.entries(links).map(([name, href]) => <li key={name}><a href={href} target="_blank" rel="me noopener">{name}</a></li>)}</ul></nav>
         </div>

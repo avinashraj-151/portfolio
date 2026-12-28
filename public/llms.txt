@@ -9,6 +9,7 @@
 - [SnapFold: Image to PDF Scanner](https://www.avinashraj.in/snapfold): Free, offline Android app that turns photos into PDFs. Scan documents with the camera or convert gallery images (JPG, PNG) to PDF, with 4-corner crop, rotate, filters, drag-to-reorder pages, and best/medium/low quality options. No account, no uploads, no tracking. Google Play: https://play.google.com/store/apps/details?id=com.snapfold.app
 - [CricDeck](https://www.avinashraj.in/cricdeck): Cricket trump card game for Android, getting ready to launch in India. The page has the full rules and a playable Super Over.
 - [Crew](https://www.avinashraj.in/crew): Mac app that runs several AI coding agents (Claude Code, Codex, Gemini, Cursor, Antigravity, OpenCode) on one project, each in its own Git worktree. You approve the plan and the merge. Its voice assistant is called Buddy. In development, macOS 14 or later.
+- [ClearFocus](https://www.avinashraj.in/clearfocus): Free, open-source ad blocker for Google Chrome (128 or later, on a computer) under GPLv3. Blocks ads, trackers, pop-ups and known harmful sites, helps skip YouTube video ads, and hides sponsored posts on Facebook, Instagram, Reels and X. Installed from ClearFocus-3.4.0.zip in six steps with built-in update notifications.
 
 ## Earlier work
 
@@ -26,6 +27,7 @@
 
 - [SnapFold](https://www.avinashraj.in/snapfold/privacy)
 - [CricDeck](https://www.avinashraj.in/cricdeck/privacy)
+- [ClearFocus](https://www.avinashraj.in/clearfocus/privacy)
 
 ## Optional
 
