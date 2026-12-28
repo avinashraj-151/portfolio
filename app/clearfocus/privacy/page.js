@@ -15,7 +15,7 @@ export default function ClearFocusPrivacy() {
     <Shell>
       <article id="main" className={s.policy}>
         <h1>Privacy and licence</h1>
-        <p>For ClearFocus version {version}. Last updated 28 December 2026.</p>
+        <p>For ClearFocus version {version}. Last updated 29 December 2026.</p>
         <p className={s.lead}>ClearFocus works on your computer. It does not collect your browsing history or personal details, and it sends nothing about you to its maker.</p>
 
         <h2>What stays on your computer</h2>

@@ -1,19 +1,19 @@
 /* Everything the ClearFocus pages say about the extension, in one place. */
 
-export const version = "3.4.0"
-export const releasedAt = "2026-12-28"
-export const zipFile = "ClearFocus-3.4.0.zip"
+export const version = "3.4.1"
+export const releasedAt = "2026-12-29"
+export const zipFile = "ClearFocus-3.4.1.zip"
 export const zip = `/clearfocus/${zipFile}`
 export const zipSize = "4.2 MB"
-export const zipSha256 = "1026be52ee2b9740ffa7c7111113bbeeaf9b8171ea397be1d4837617bbac4cf1"
+export const zipSha256 = "cb66805bed4627ca83d1cc9bfe68e4692d0b84ecf6ce2ea25cbf8046f052d2f5"
 export const guide = "/clearfocus/ClearFocus-Installation-Guide.pdf"
 export const source = ""
 export const needs = "Google Chrome 128 or later"
 
 export const releaseNotes = [
+  "Fixed rejected fetch handling on X, procedural filter script loading order, and sandboxed blank frame injection.",
   "Automatic privacy-preserving update checks every 12 hours with an in-popup update banner and 3-day snooze.",
-  "Applies Complete mode ad-slot CSS at document start with expanded publisher, iframe and sponsored-module coverage.",
-  "YouTube video ad skipping, social feed filtering on Facebook, Instagram, Reels and X, and 5/15/30-minute site pauses.",
+  "Document-start Complete mode ad-slot CSS, YouTube ad skipping, social feed cleanup, and 5/15/30-minute site pauses.",
 ]
 
 export const clears = [
