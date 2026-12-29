@@ -121,7 +121,7 @@ export default function SnapFoldPage() {
       <section id="questions" className={s.ask} aria-labelledby="faq-title">
         <div className={`${s.wrap} ${s.faq}`}>
           <div>
-            <h2 id="faq-title">Questions</h2>
+            <h2 id="faq-title">Questions and answers</h2>
             <p>Something else, or something broken? Write to <a href={`mailto:${email}?subject=SnapFold`}>{email}</a>.</p>
           </div>
           <div>{HOME_QA.map(([q, a], i) => <details key={q} open={i === 0}><summary><h3>{q}</h3></summary><p>{a}</p></details>)}</div>
