@@ -6,10 +6,35 @@
 
 - [GateExam](https://www.avinashraj.in/work/gateexam): Preparation platform for GATE Computer Science, with a syllabus roadmap, previous-year questions, timed mocks and an AI tutor. https://gateexam.org
 - [RealCalculators](https://www.avinashraj.in/work/realcalculators): 166 free calculators for money, health, maths and everyday sums. https://www.realcalculators.com/
-- [SnapFold: Image to PDF Scanner](https://www.avinashraj.in/snapfold): Free, offline Android app that turns photos into PDFs. Scan documents with the camera or convert gallery images (JPG, PNG) to PDF, with 4-corner crop, rotate, filters, drag-to-reorder pages, and best/medium/low quality options. No account, no uploads, no tracking. Google Play: https://play.google.com/store/apps/details?id=com.snapfold.app
+- [SnapFold: 38 PDF and photo tools for Android.](https://www.avinashraj.in/snapfold): Compress a photo to 50 KB or 100 KB for a form, turn photos, Word, Excel and PowerPoint files into PDF, and edit, sign, merge, split, compress or protect PDFs. No account and no uploads: the files stay on the phone. Free with ads from Google. The tools work without internet, only the ads need a connection. It does not turn a PDF back into Word or Excel and does not read text in scans. Android 7 or later. Google Play: https://play.google.com/store/apps/details?id=com.snapfold.app
 - [CricDeck](https://www.avinashraj.in/cricdeck): Cricket trump card game for Android, getting ready to launch in India. The page has the full rules and a playable Super Over.
 - [Crew](https://www.avinashraj.in/crew): Mac app that runs several AI coding agents (Claude Code, Codex, Gemini, Cursor, Antigravity, OpenCode) on one project, each in its own Git worktree. You approve the plan and the merge. Its voice assistant is called Buddy. In development, macOS 14 or later.
 - [ClearFocus](https://www.avinashraj.in/clearfocus): Free, open-source ad blocker for Google Chrome (128 or later, on a computer) under GPLv3. Blocks ads, trackers, pop-ups and known harmful sites, helps skip YouTube video ads, and hides sponsored posts on Facebook, Instagram, Reels and X. Installed from ClearFocus-3.4.1.zip in six steps with built-in update notifications.
+
+## SnapFold guides
+
+- [All guides](https://www.avinashraj.in/snapfold/guides)
+- [How to compress a photo to 50 KB or 100 KB for an online form](https://www.avinashraj.in/snapfold/guides/compress-photo-to-50kb)
+- [How to make a signature photo for an online form in 20 KB](https://www.avinashraj.in/snapfold/guides/signature-for-online-form)
+- [How to make a PDF smaller on Android](https://www.avinashraj.in/snapfold/guides/compress-pdf)
+- [How to merge PDF files on Android](https://www.avinashraj.in/snapfold/guides/merge-pdf)
+- [How to split a PDF or take out pages on Android](https://www.avinashraj.in/snapfold/guides/split-pdf)
+- [How to turn photos into a PDF on Android](https://www.avinashraj.in/snapfold/guides/images-to-pdf)
+- [How to convert Word to PDF on Android](https://www.avinashraj.in/snapfold/guides/word-to-pdf)
+- [How to convert Excel to PDF on Android](https://www.avinashraj.in/snapfold/guides/excel-to-pdf)
+- [How to convert PowerPoint to PDF on Android](https://www.avinashraj.in/snapfold/guides/powerpoint-to-pdf)
+- [How to edit a PDF on Android](https://www.avinashraj.in/snapfold/guides/edit-pdf)
+- [How to sign a PDF on Android with your finger](https://www.avinashraj.in/snapfold/guides/sign-pdf)
+- [How to put a password on a PDF on Android](https://www.avinashraj.in/snapfold/guides/protect-pdf)
+- [How to remove a password from a PDF on Android](https://www.avinashraj.in/snapfold/guides/unlock-pdf)
+- [How to convert a PDF to JPG on Android](https://www.avinashraj.in/snapfold/guides/pdf-to-images)
+- [How to make a photo smaller in KB on Android](https://www.avinashraj.in/snapfold/guides/compress-image)
+- [How to blur a face, number plate or address in a photo on Android](https://www.avinashraj.in/snapfold/guides/blur-photo)
+- [How to resize a photo in pixels on Android](https://www.avinashraj.in/snapfold/guides/resize-image)
+- [How to convert HEIC to JPG on Android](https://www.avinashraj.in/snapfold/guides/heic-to-jpg)
+- [How to remove location and other hidden details from a photo](https://www.avinashraj.in/snapfold/guides/remove-photo-metadata)
+- [How to remove a white background from a picture on Android](https://www.avinashraj.in/snapfold/guides/remove-background)
+- [How to join screenshots into one long picture on Android](https://www.avinashraj.in/snapfold/guides/stitch-screenshots)
 
 ## Earlier work
 

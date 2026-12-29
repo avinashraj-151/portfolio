@@ -159,8 +159,8 @@ export const work = [
     href: "/snapfold",
     url: "https://play.google.com/store/apps/details?id=com.snapfold.app&utm_source=avinashraj.in&utm_medium=website&utm_campaign=portfolio",
     visit: "Get it on Google Play",
-    line: "A free Android app that turns photos into clean PDFs, without the internet.",
-    demo: "crop"
+    line: "38 PDF and photo tools for Android.",
+    demo: "snap"
   },
   {
     id: "clearfocus",

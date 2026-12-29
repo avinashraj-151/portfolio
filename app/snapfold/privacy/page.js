@@ -1,9 +1,10 @@
-import { email, pageMeta } from "@/lib/site"
+import { email } from "@/lib/site"
+import { snapMeta } from "../facts"
 import Shell from "../Shell"
 import s from "../snapfold.module.css"
 
-export const metadata = pageMeta({ title: "Privacy policy for SnapFold", description: "What stays on your phone and what Google receives for ads. This policy covers SnapFold 2.0.0 and later.", path: "/snapfold/privacy", image: "/snapfold/feature-graphic.png" })
-export const viewport = { themeColor: "#45dff8" }
+export const metadata = snapMeta({ title: "Privacy policy for SnapFold", description: "What stays on your phone and what Google receives for ads. This policy covers SnapFold 2.0.0 and later.", path: "/snapfold/privacy" })
+export const viewport = { themeColor: "#4b2be0" }
 
 /* The app shows the same text. Change both together. */
 const policy = [

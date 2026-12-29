@@ -72,7 +72,7 @@ export default function Home() {
       <div id="work">
         <Band id="gateexam">More than 660 students are using it to prepare for GATE CS 2027. It has a syllabus roadmap, fifteen years of questions, timed mocks and an AI tutor.</Band>
         <Band id="realcalculators" flip>Every page shows its formula, runs in the browser and asks for no account.</Band>
-        <Band id="snapfold">Scan notes, receipts and forms, or pick photos you already have. Nothing is uploaded and there is no account.</Band>
+        <Band id="snapfold">Compress a photo to 50 KB for a form, turn photos into one PDF, and edit, sign or shrink any PDF. Your files stay on your phone.</Band>
         <Band id="cricdeck" flip>Call one number on your card, and the higher number wins the round. It is getting ready to launch, starting in India.</Band>
         <Band id="crew">Each agent has a role, and Buddy, its voice assistant, lets you talk to it while you work. I use it on my own projects.</Band>
         <Band id="clearfocus" flip>Move across the page to see it with and without ClearFocus. Everything it does stays on your computer, with no account and no tracking.</Band>

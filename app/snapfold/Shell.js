@@ -5,9 +5,8 @@ import { email } from "@/lib/site"
 import { app, store } from "./facts"
 import s from "./snapfold.module.css"
 
-/* Gabarito, for its round heavy letters like the ones on the app icon; Kalam is the handwriting on the scanned page. Both SIL Open Font License. */
+/* Gabarito, for its round heavy letters like the shape of the app icon. SIL Open Font License. */
 const sans = localFont({ src: "./fonts/Gabarito.woff2", weight: "400 900", variable: "--sf-sans", display: "swap" })
-const hand = localFont({ src: "./fonts/Kalam.woff2", weight: "400", variable: "--sf-hand", display: "swap", preload: false })
 
 export function Play({ small = false }) {
   if (small) return <a href={store} target="_blank" rel="noopener" className={`${s.play} ${s.small}`}>Get the app</a>
@@ -25,15 +24,15 @@ export function Play({ small = false }) {
 /** The SnapFold pages' own header and footer. */
 export default function Shell({ children }) {
   return (
-    <div className={`${s.root} ${sans.variable} ${hand.variable}`}>
+    <div className={`${s.root} ${sans.variable}`}>
       <a className={s.skip} href="#main">Skip to content</a>
       <header className={s.top}>
         <div className={s.wrap}>
-          <Link href="/snapfold" className={s.brand}><Image src="/snapfold/icon.png" alt="" width={40} height={40} loading="eager" />SnapFold</Link>
+          <Link href="/snapfold" className={s.brand}><Image src="/snapfold/app-icon.png" alt="" width={40} height={40} loading="eager" />SnapFold</Link>
           <nav aria-label="SnapFold">
-            <Link href="/snapfold#how">How it works</Link>
-            <Link href="/snapfold#features">Features</Link>
-            <Link href="/snapfold#privacy">Privacy</Link>
+            <Link href="/snapfold#features">What it does</Link>
+            <Link href="/snapfold#tools">All 38 tools</Link>
+            <Link href="/snapfold/guides">Guides</Link>
             <Link href="/snapfold#questions">Questions</Link>
           </nav>
           <Play small />
@@ -43,7 +42,7 @@ export default function Shell({ children }) {
       <footer className={s.foot}>
         <div className={s.wrap}>
           <p>SnapFold is made in Bihar, India, by <Link href="/">Avinash Raj</Link>.</p>
-          <nav aria-label="More"><a href={app} target="_blank" rel="noopener">Google Play</a><Link href="/snapfold/privacy">Privacy policy</Link><a href={`mailto:${email}?subject=SnapFold`}>Contact</a></nav>
+          <nav aria-label="More"><Link href="/snapfold/guides">Guides</Link><a href={app} target="_blank" rel="noopener">Google Play</a><Link href="/snapfold/privacy">Privacy policy</Link><a href={`mailto:${email}?subject=SnapFold`}>Contact</a></nav>
           <p className={s.fine}>Google Play and the Google Play logo are trademarks of Google LLC.</p>
         </div>
       </footer>
