@@ -7,6 +7,7 @@ const nextConfig = {
     return [
       { source: "/projects", destination: "/", permanent: true },
       { source: "/contact", destination: "/services", permanent: true },
+      { source: "/hop-to-13", destination: "/hopto13", permanent: true },
       { source: "/work/crew", destination: "/crew", permanent: true },
       { source: "/work/cricdeck", destination: "/cricdeck", permanent: true },
       ...["/experience", "/achievements", "/resume"].map((source) => ({ source, destination: "/about", permanent: true })),

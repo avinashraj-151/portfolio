@@ -8,6 +8,7 @@
 - [RealCalculators](https://www.avinashraj.in/work/realcalculators): 166 free calculators for money, health, maths and everyday sums. https://www.realcalculators.com/
 - [SnapFold: 38 PDF and photo tools for Android.](https://www.avinashraj.in/snapfold): Compress a photo to 50 KB or 100 KB for a form, turn photos, Word, Excel and PowerPoint files into PDF, and edit, sign, merge, split, compress or protect PDFs. No account and no uploads: the files stay on the phone. Free with ads from Google. The tools work without internet, only the ads need a connection. It does not turn a PDF back into Word or Excel and does not read text in scans. Android 7 or later. Google Play: https://play.google.com/store/apps/details?id=com.snapfold.app
 - [CricDeck](https://www.avinashraj.in/cricdeck): Cricket trump card game for Android, getting ready to launch in India. The page has the full rules and a playable Super Over.
+- [Hop to 13](https://www.avinashraj.in/hopto13): Number puzzle game for Android, coming to Google Play. Move Hoppy the rabbit over a 5 by 5 board, add up the numbers he lands on, and reach the star with exactly 13. With an odd total he hops in an L, with an even total he slides. 300 levels in 15 worlds and a daily puzzle. The page has three playable puzzles.
 - [Crew](https://www.avinashraj.in/crew): Mac app that runs several AI coding agents (Claude Code, Codex, Gemini, Cursor, Antigravity, OpenCode) on one project, each in its own Git worktree. You approve the plan and the merge. Its voice assistant is called Buddy. In development, macOS 14 or later.
 - [ClearFocus](https://www.avinashraj.in/clearfocus): Free, open-source ad blocker for Google Chrome (128 or later, on a computer) under GPLv3. Blocks ads, trackers, pop-ups and known harmful sites, helps skip YouTube video ads, and hides sponsored posts on Facebook, Instagram, Reels and X. Installed from ClearFocus-3.4.1.zip in six steps with built-in update notifications.
 
@@ -52,6 +53,7 @@
 
 - [SnapFold](https://www.avinashraj.in/snapfold/privacy)
 - [CricDeck](https://www.avinashraj.in/cricdeck/privacy)
+- [Hop to 13](https://www.avinashraj.in/hopto13/privacy)
 - [ClearFocus](https://www.avinashraj.in/clearfocus/privacy)
 
 ## Optional
